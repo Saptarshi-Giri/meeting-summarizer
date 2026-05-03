@@ -1,0 +1,31 @@
+{
+  "name": "meeting-summarizer",
+  "version": "1.0.0",
+  "main": "index.js",
+"scripts": {
+  "dev": "nodemon src/app.js",
+  "start": "node src/app.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "assemblyai": "^4.32.1",
+    "axios": "^1.15.2",
+    "better-sqlite3": "^12.9.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "google-auth-library": "^10.6.2",
+    "googleapis": "^171.4.0",
+    "morgan": "^1.10.1",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^8.0.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
+
